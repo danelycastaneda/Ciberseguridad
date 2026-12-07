@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Firma y Verificación RSA</title>
+</head>
+<body>
+
+    <form method="POST" enctype="multipart/form-data">
+        <div>
+            <div>
+                <label for="archivo"><strong>Seleccionar archivo:</strong></label><br>
+                <input type="file" id="archivo" name="archivo" required>
+            </div>
+
+            <br>
+            <div>
+                <button type="submit" name="accion" value="firmar">Firmar</button>
+                <button type="submit" name="accion" value="verificar">Verificar</button>
+            </div>
+
+            <br>
+
+            <div>
+                <strong>Estado del documento:</strong><br>
+                {% if mensaje %}
+                    {{ mensaje }}
+                {% else %}
+                    Esperando acción...
+                {% endif %}
+            </div>
+        </div>
+    </form>
+
+</body>
+</html>
