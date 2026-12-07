@@ -1,12 +1,12 @@
 # Ciberseguridad
 Repositorio de prácticas de Ciberseguridad . Incluye código en Python de hash, cifrado simétrico y asimétrico, firma digital con Flask, comunicación con sockets y TLS, y dominio con HTTPS. Cada carpeta explica qué hace el código.
 
-# Prácticas de [Nombre de la materia]
+# Prácticas de Ciberseguridad
 
-**Alumno:** [Tu nombre completo]
-**Grupo:** [Tu grupo]
-**Profesor:** [Nombre del profesor]
-**Institución:** [Nombre de la escuela]
+**Alumno:** DANELY CASTAÑEDA GUERRERO
+**Grupo:** 7A
+**Profesor:** MSC.LUIS ALBERTO ESPEJO PONCE
+**Institución:** INSTITUTO TECNOLÓGICO SUPERIOR DE ZACAPOAXTLA
 **Fecha de entrega:** 9 de diciembre de 2026
 
 Este repositorio reúne los programas de las prácticas de la materia. Cada proyecto
