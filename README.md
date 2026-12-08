@@ -1,11 +1,4 @@
-# Prácticas de [Nombre de la materia]
-
-**Alumno:** [Tu nombre completo]
-**Grupo:** [Tu grupo]
-**Profesor:** [Nombre del profesor]
-**Institución:** [Nombre de la escuela]
-**Fecha de entrega:** 9 de diciembre de 2026
-
+# Prácticas de Ciberseguridad
 Este repositorio reúne los programas de las prácticas de la materia. Cada proyecto
 está en su propia carpeta, y en este documento se explica qué hace su código y cómo
 ejecutarlo. La explicación detallada de cada práctica, con capturas y bibliografía,
